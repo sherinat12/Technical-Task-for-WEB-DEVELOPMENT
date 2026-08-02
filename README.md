@@ -14,7 +14,7 @@ A responsive 4-page company website developed using HTML, CSS, and JavaScript.
 - Navigation Menu
 - Hero Section 
 - Service Cards
-- Contact Form
+- Contact Form 
 - Hover Effects
 - Mobile-Friendly Layout
 
