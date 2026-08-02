@@ -4,7 +4,7 @@ A responsive 4-page company website developed using HTML, CSS, and JavaScript.
 
 ## Pages
 - Home
-- About
+- About 
 - Services 
 - Contact
 
