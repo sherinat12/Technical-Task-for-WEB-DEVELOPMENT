@@ -12,7 +12,7 @@ A responsive 4-page company website developed using HTML, CSS, and JavaScript.
 - Responsive Design 
 - Modern UI
 - Navigation Menu
-- Hero Section
+- Hero Section 
 - Service Cards
 - Contact Form
 - Hover Effects
